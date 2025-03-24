@@ -1,5 +1,5 @@
 # Quick Navigation
-- [Setup](Setup)
+- [Setup](Home)
 - [1. Understanding Java – The House Analogy](Understanding-Java-The-House-Analogy)
 - [2. Data Types – Different Kinds of Data in Java](Data-Types-Different-Kinds-of-Data-in-Java)
 - [3. Scanner – Taking User Input](Scanner-Taking-User-Input)
