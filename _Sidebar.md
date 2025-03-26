@@ -7,15 +7,15 @@
 ## 🟢 Beginner Topics  
 - [1. Understanding Java – The House Analogy](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Understanding-Java-%E2%80%93-The-House-Analogy)  
 - [2. Data Types – Different Kinds of Data in Java](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Data-Types-%E2%80%93-Different-Kinds-of-Data-in-Java)  
-  - [Practice Problem 1](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Understanding-Java-Practice-Problems)
+  - [Practice Problem 1](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-1)
 - [3. Scanner – Taking User Input](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Scanner-%E2%80%93-Taking-User-Input)
-  - [Practice Problem 2](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Understanding-Java-Practice-Problems)  
+  - [Practice Problem 2](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-2)  
 - [4. Operators – Doing Math and Comparisons in Java](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Operators-%E2%80%93-Doing-Math-and-Comparisons-in-Java)  
-  - [Practice Problem 3](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Understanding-Java-Practice-Problems)  
+  - [Practice Problem 3](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-3)  
 - [5. If, Else If, and Else – Making Decisions in Java](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/If,-Else-If,-and-Else-%E2%80%93-Making-Decisions-in-Java)  
-  - [Practice Problem 4](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Understanding-Java-Practice-Problems)  
+  - [Practice Problem 4](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-4)  
 
-- #### ⭐ [SKILL CHECK 1: Basics Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Skill-Check-1)  
+- #### ⭐ [SKILL CHECK 1: Basics Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/SKILL-CHECK-1:-Basics-Assessment)  
  
 
 ###
