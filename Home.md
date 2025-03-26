@@ -1,7 +1,7 @@
 # **How to Install and Set Up IntelliJ IDEA** 🚀  
 IntelliJ IDEA is one of the best Integrated Development Environments (IDEs) for Java development. Follow this **step-by-step guide** to download, install, and set it up.  
 
-> 🎓 **Are you a student?** You can get **IntelliJ IDEA Ultimate for FREE!** 👉 [Click here](#bonus-get-intellij-idea-ultimate-for-free-as-a-student) to jump to the student discount section.  
+> 🎓 **Are you a student?** You can get **IntelliJ IDEA Ultimate for FREE!** 👉 [Click here](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki#-bonus-get-intellij-idea-ultimate-for-free-as-a-student) to jump to the student discount section.  
 
 ---
 
