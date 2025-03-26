@@ -21,15 +21,25 @@
 ###
 
 - [6. Switch Statements – A Faster Way to Make Decisions](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Switch-Statements-%E2%80%93-A-Faster-Way-to-Make-Decisions)  
+  - [Practice Problem 5](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-5)  
 - [7. Methods – The Different Rooms in the House](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Methods-%E2%80%93-The-Different-Rooms-in-the-House)  
+  - [Practice Problem 6](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-6)  
 - [8. Loops – Doing Things Over and Over Again](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Loops-%E2%80%93-Doing-Things-Over-and-Over-Again)  
+  - [Practice Problem 7](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-7)  
 - [9. Arrays – Storing Multiple Values in One Place](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Arrays-%E2%80%93-Storing-Multiple-Values-in-One-Place)  
+  - [Practice Problem 8](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-8)  
 - [10. Try-Catch – Handling Errors Like a Safety Net](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Try-Catch-%E2%80%93-Handling-Errors-Like-a-Safety-Net)  
-- #### ⭐ [SKILL CHECK 2: Basics Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Skill-Check-1)  
+  - [Practice Problem 9](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-9)  
+- #### ⭐ [SKILL CHECK 2: Basics Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Skill-Check-2)  
 ---
 
 ## 🔵 Advanced Topics  
-- [11. ArrayLists – Super Flexible Arrays](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/ArrayLists-%E2%80%93-Super-Flexible-Arrays)  
+- [11. ArrayLists – Super Flexible Arrays](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/ArrayLists-%E2%80%93-Super-Flexible-Arrays)
+  - [Practice Problem 10](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-10)    
 - [12. HashMaps – Storing Key-Value Pairs](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/HashMaps-%E2%80%93-Storing-Key-Value-Pairs)  
+  - [Practice Problem 11](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-11)    
 - [13. Object-Oriented Programming (OOP) – Making Java More Powerful 🚀](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Object-Oriented-Programming-(OOP)-%E2%80%93-Making-Java-More-Powerful)  
+  - [Practice Problem 12](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-12)    
 - [14. Constructors – Special Methods for Creating Objects 🏗️](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Constructors-%E2%80%93-Special-Methods-for-Creating-Objects)  
+  - [Practice Problem 13](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-13)    
+- #### ⭐ [SKILL CHECK 3: Advanced Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Skill-Check-3)  
