@@ -34,19 +34,19 @@
   - [📝 Practice Problem 5](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-5)  
 
 ### 7️⃣ Methods  
-- [The Different Rooms in the House](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Methods-%E2%80%93-The-Different-Rooms-in-the-House)  
+- [The Different Rooms in the House](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Methods-–-The-Different-Rooms-in-the-House)  
   - [📝 Practice Problem 6](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-6)  
 
 ### 8️⃣ Loops  
-- [Doing Things Over and Over Again](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Loops-%E2%80%93-Doing-Things-Over-and-Over-Again)  
+- [Doing Things Over and Over Again](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Loops-–-Doing-Things-Over-and-Over-Again)  
   - [📝 Practice Problem 7](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-7)  
 
 ### 9️⃣ Arrays  
-- [Storing Multiple Values in One Place](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Arrays-%E2%80%93-Storing-Multiple-Values-in-One-Place)  
+- [Storing Multiple Values in One Place](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Arrays-–-Storing-Multiple-Values-in-One-Place)  
   - [📝 Practice Problem 8](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-8)  
 
 ### 🔟 Try-Catch  
-- [Handling Errors Like a Safety Net](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Try-Catch-%E2%80%93-Handling-Errors-Like-a-Safety-Net)  
+- [Handling Errors Like a Safety Net](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Try‐Catch-–-Handling-Errors-Like-a-Safety-Net)  
   - [📝 Practice Problem 9](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Practice-Problem-9)  
 
 ### ⭐ [SKILL CHECK 2: Basics Assessment](https://github.com/PizzaSpark/Java-Programming-Beginner-Notes/wiki/Skill-Check-2)  
